@@ -1,0 +1,36 @@
+C:\Users\rmoyano\Desktop\Universidad\Programacion 3\Tp-WinForm\presentacion\bin\Debug\presentacion.exe.config
+C:\Users\rmoyano\Desktop\Universidad\Programacion 3\Tp-WinForm\presentacion\bin\Debug\presentacion.exe
+C:\Users\rmoyano\Desktop\Universidad\Programacion 3\Tp-WinForm\presentacion\bin\Debug\presentacion.pdb
+C:\Users\rmoyano\Desktop\Universidad\Programacion 3\Tp-WinForm\presentacion\bin\Debug\dominio.dll
+C:\Users\rmoyano\Desktop\Universidad\Programacion 3\Tp-WinForm\presentacion\bin\Debug\negocio.dll
+C:\Users\rmoyano\Desktop\Universidad\Programacion 3\Tp-WinForm\presentacion\bin\Debug\dominio.pdb
+C:\Users\rmoyano\Desktop\Universidad\Programacion 3\Tp-WinForm\presentacion\bin\Debug\negocio.pdb
+C:\Users\rmoyano\Desktop\Universidad\Programacion 3\Tp-WinForm\presentacion\obj\Debug\presentacion.csproj.AssemblyReference.cache
+C:\Users\rmoyano\Desktop\Universidad\Programacion 3\Tp-WinForm\presentacion\obj\Debug\presentacion.csproj.SuggestedBindingRedirects.cache
+C:\Users\rmoyano\Desktop\Universidad\Programacion 3\Tp-WinForm\presentacion\obj\Debug\presentacion.Properties.Resources.resources
+C:\Users\rmoyano\Desktop\Universidad\Programacion 3\Tp-WinForm\presentacion\obj\Debug\presentacion.csproj.GenerateResource.cache
+C:\Users\rmoyano\Desktop\Universidad\Programacion 3\Tp-WinForm\presentacion\obj\Debug\presentacion.csproj.CoreCompileInputs.cache
+C:\Users\rmoyano\Desktop\Universidad\Programacion 3\Tp-WinForm\presentacion\obj\Debug\presentacion.csproj.CopyComplete
+C:\Users\rmoyano\Desktop\Universidad\Programacion 3\Tp-WinForm\presentacion\obj\Debug\presentacion.exe
+C:\Users\rmoyano\Desktop\Universidad\Programacion 3\Tp-WinForm\presentacion\obj\Debug\presentacion.pdb
+C:\Users\rmoyano\Desktop\Universidad\Programacion 3\TP-Winform\presentacion\obj\Debug\presentacion.Form1.resources
+C:\Users\rmoyano\Desktop\Universidad\Programacion 3\TP-Winform\presentacion\obj\Debug\presentacion.frmAltaArticulo.resources
+C:\Users\rmoyano\Desktop\Universidad\Programacion 3\TP-Winform\presentacion\obj\Debug\presentacion.VerDetalle.resources
+C:\Users\cferl\Desktop\UTN nivelacion\Programacion III\TP 2 final\TP-Winform\TP-Winform\presentacion\bin\Debug\presentacion.exe.config
+C:\Users\cferl\Desktop\UTN nivelacion\Programacion III\TP 2 final\TP-Winform\TP-Winform\presentacion\bin\Debug\presentacion.exe
+C:\Users\cferl\Desktop\UTN nivelacion\Programacion III\TP 2 final\TP-Winform\TP-Winform\presentacion\bin\Debug\presentacion.pdb
+C:\Users\cferl\Desktop\UTN nivelacion\Programacion III\TP 2 final\TP-Winform\TP-Winform\presentacion\bin\Debug\dominio.dll
+C:\Users\cferl\Desktop\UTN nivelacion\Programacion III\TP 2 final\TP-Winform\TP-Winform\presentacion\bin\Debug\negocio.dll
+C:\Users\cferl\Desktop\UTN nivelacion\Programacion III\TP 2 final\TP-Winform\TP-Winform\presentacion\bin\Debug\dominio.pdb
+C:\Users\cferl\Desktop\UTN nivelacion\Programacion III\TP 2 final\TP-Winform\TP-Winform\presentacion\bin\Debug\negocio.pdb
+C:\Users\cferl\Desktop\UTN nivelacion\Programacion III\TP 2 final\TP-Winform\TP-Winform\presentacion\obj\Debug\presentacion.csproj.AssemblyReference.cache
+C:\Users\cferl\Desktop\UTN nivelacion\Programacion III\TP 2 final\TP-Winform\TP-Winform\presentacion\obj\Debug\presentacion.exe.config
+C:\Users\cferl\Desktop\UTN nivelacion\Programacion III\TP 2 final\TP-Winform\TP-Winform\presentacion\obj\Debug\presentacion.Form1.resources
+C:\Users\cferl\Desktop\UTN nivelacion\Programacion III\TP 2 final\TP-Winform\TP-Winform\presentacion\obj\Debug\presentacion.frmAltaArticulo.resources
+C:\Users\cferl\Desktop\UTN nivelacion\Programacion III\TP 2 final\TP-Winform\TP-Winform\presentacion\obj\Debug\presentacion.Properties.Resources.resources
+C:\Users\cferl\Desktop\UTN nivelacion\Programacion III\TP 2 final\TP-Winform\TP-Winform\presentacion\obj\Debug\presentacion.VerDetalle.resources
+C:\Users\cferl\Desktop\UTN nivelacion\Programacion III\TP 2 final\TP-Winform\TP-Winform\presentacion\obj\Debug\presentacion.csproj.GenerateResource.cache
+C:\Users\cferl\Desktop\UTN nivelacion\Programacion III\TP 2 final\TP-Winform\TP-Winform\presentacion\obj\Debug\presentacion.csproj.CoreCompileInputs.cache
+C:\Users\cferl\Desktop\UTN nivelacion\Programacion III\TP 2 final\TP-Winform\TP-Winform\presentacion\obj\Debug\presenta.D2D8CCE5.Up2Date
+C:\Users\cferl\Desktop\UTN nivelacion\Programacion III\TP 2 final\TP-Winform\TP-Winform\presentacion\obj\Debug\presentacion.exe
+C:\Users\cferl\Desktop\UTN nivelacion\Programacion III\TP 2 final\TP-Winform\TP-Winform\presentacion\obj\Debug\presentacion.pdb
